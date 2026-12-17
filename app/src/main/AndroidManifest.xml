@@ -1,0 +1,275 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_DATA_SYNC" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_SPECIAL_USE" />
+    <uses-permission android:name="android.permission.WAKE_LOCK" />
+    <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES" />
+    <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM" />
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+    <uses-permission android:name="android.permission.USE_BIOMETRIC" />
+    <queries>
+        <intent>
+            <action android:name="android.speech.RecognitionService" />
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.TTS_SERVICE" />
+        </intent>
+    </queries>
+    <application android:label="MuseKu Pro" android:icon="@mipmap/ic_launcher"
+        android:theme="@style/AppTheme" android:allowBackup="false"
+        android:hardwareAccelerated="true" android:supportsRtl="true"
+        android:usesCleartextTraffic="false">
+        <activity android:name=".MainActivity" android:exported="true" android:label="MuseKu Pro">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity android:name=".BroadcastActivity" android:exported="false" android:label="@string/label_broadcast" android:windowSoftInputMode="adjustResize" android:theme="@style/SubTheme" />
+        <activity android:name=".TalkActivity" android:exported="false" android:label="@string/label_talk" android:windowSoftInputMode="adjustResize" android:theme="@style/SubTheme" />
+        <activity android:name=".BridgeActivity" android:exported="false" android:label="Muse Talk Bridge" android:windowSoftInputMode="adjustResize" android:theme="@style/SubTheme" />
+        <activity android:name=".DiagnosticsActivity" android:exported="false" android:label="@string/label_diagnostics" android:theme="@style/SubTheme" />
+        <activity android:name=".CompareActivity" android:exported="false" android:label="@string/label_compare" android:theme="@style/SubTheme" />
+        <activity android:name=".SearchActivity" android:exported="false" android:label="@string/label_search" android:windowSoftInputMode="adjustResize" android:theme="@style/SubTheme" />
+        <activity android:name=".WidgetConfigActivity" android:exported="true" android:label="@string/label_widget_config" android:theme="@style/SubTheme">
+            <intent-filter><action android:name="android.appwidget.action.APPWIDGET_CONFIGURE" /></intent-filter>
+        </activity>
+        <activity android:name=".DownloadLogActivity" android:exported="false" android:label="@string/label_download_log" android:theme="@style/SubTheme" />
+        <service android:name=".BroadcastService" android:exported="false" android:foregroundServiceType="dataSync" />
+        <service android:name=".KeepAliveService" android:exported="false" android:foregroundServiceType="specialUse">
+            <property android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE"
+                android:value="Keeps user-opened warm account slots alive in the background at the user explicit opt-in" />
+        </service>
+        <service android:name=".SlotKeepAlive1" android:exported="false"
+            android:process=":acc1" android:foregroundServiceType="specialUse">
+            <property android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE"
+                android:value="Keeps this user-opened warm account slot alive in the background at the user explicit opt-in" />
+        </service>
+        <service android:name=".SlotKeepAlive2" android:exported="false"
+            android:process=":acc2" android:foregroundServiceType="specialUse">
+            <property android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE"
+                android:value="Keeps this user-opened warm account slot alive in the background at the user explicit opt-in" />
+        </service>
+        <service android:name=".SlotKeepAlive3" android:exported="false"
+            android:process=":acc3" android:foregroundServiceType="specialUse">
+            <property android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE"
+                android:value="Keeps this user-opened warm account slot alive in the background at the user explicit opt-in" />
+        </service>
+        <service android:name=".SlotKeepAlive4" android:exported="false"
+            android:process=":acc4" android:foregroundServiceType="specialUse">
+            <property android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE"
+                android:value="Keeps this user-opened warm account slot alive in the background at the user explicit opt-in" />
+        </service>
+        <service android:name=".SlotKeepAlive5" android:exported="false"
+            android:process=":acc5" android:foregroundServiceType="specialUse">
+            <property android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE"
+                android:value="Keeps this user-opened warm account slot alive in the background at the user explicit opt-in" />
+        </service>
+        <service android:name=".SlotKeepAlive6" android:exported="false"
+            android:process=":acc6" android:foregroundServiceType="specialUse">
+            <property android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE"
+                android:value="Keeps this user-opened warm account slot alive in the background at the user explicit opt-in" />
+        </service>
+        <service android:name=".SlotKeepAlive7" android:exported="false"
+            android:process=":acc7" android:foregroundServiceType="specialUse">
+            <property android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE"
+                android:value="Keeps this user-opened warm account slot alive in the background at the user explicit opt-in" />
+        </service>
+        <service android:name=".SlotKeepAlive8" android:exported="false"
+            android:process=":acc8" android:foregroundServiceType="specialUse">
+            <property android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE"
+                android:value="Keeps this user-opened warm account slot alive in the background at the user explicit opt-in" />
+        </service>
+        <service android:name=".SlotKeepAlive9" android:exported="false"
+            android:process=":acc9" android:foregroundServiceType="specialUse">
+            <property android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE"
+                android:value="Keeps this user-opened warm account slot alive in the background at the user explicit opt-in" />
+        </service>
+        <service android:name=".SlotKeepAlive10" android:exported="false"
+            android:process=":acc10" android:foregroundServiceType="specialUse">
+            <property android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE"
+                android:value="Keeps this user-opened warm account slot alive in the background at the user explicit opt-in" />
+        </service>
+        <service android:name=".SlotKeepAlive11" android:exported="false"
+            android:process=":acc11" android:foregroundServiceType="specialUse">
+            <property android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE"
+                android:value="Keeps this user-opened warm account slot alive in the background at the user explicit opt-in" />
+        </service>
+        <service android:name=".SlotKeepAlive12" android:exported="false"
+            android:process=":acc12" android:foregroundServiceType="specialUse">
+            <property android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE"
+                android:value="Keeps this user-opened warm account slot alive in the background at the user explicit opt-in" />
+        </service>
+        <service android:name=".SlotKeepAlive13" android:exported="false"
+            android:process=":acc13" android:foregroundServiceType="specialUse">
+            <property android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE"
+                android:value="Keeps this user-opened warm account slot alive in the background at the user explicit opt-in" />
+        </service>
+        <service android:name=".SlotKeepAlive14" android:exported="false"
+            android:process=":acc14" android:foregroundServiceType="specialUse">
+            <property android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE"
+                android:value="Keeps this user-opened warm account slot alive in the background at the user explicit opt-in" />
+        </service>
+        <service android:name=".SlotKeepAlive15" android:exported="false"
+            android:process=":acc15" android:foregroundServiceType="specialUse">
+            <property android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE"
+                android:value="Keeps this user-opened warm account slot alive in the background at the user explicit opt-in" />
+        </service>
+        <service android:name=".SlotKeepAlive16" android:exported="false"
+            android:process=":acc16" android:foregroundServiceType="specialUse">
+            <property android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE"
+                android:value="Keeps this user-opened warm account slot alive in the background at the user explicit opt-in" />
+        </service>
+        <service android:name=".SlotKeepAlive17" android:exported="false"
+            android:process=":acc17" android:foregroundServiceType="specialUse">
+            <property android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE"
+                android:value="Keeps this user-opened warm account slot alive in the background at the user explicit opt-in" />
+        </service>
+        <service android:name=".SlotKeepAlive18" android:exported="false"
+            android:process=":acc18" android:foregroundServiceType="specialUse">
+            <property android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE"
+                android:value="Keeps this user-opened warm account slot alive in the background at the user explicit opt-in" />
+        </service>
+        <service android:name=".SlotKeepAlive19" android:exported="false"
+            android:process=":acc19" android:foregroundServiceType="specialUse">
+            <property android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE"
+                android:value="Keeps this user-opened warm account slot alive in the background at the user explicit opt-in" />
+        </service>
+        <service android:name=".SlotKeepAlive20" android:exported="false"
+            android:process=":acc20" android:foregroundServiceType="specialUse">
+            <property android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE"
+                android:value="Keeps this user-opened warm account slot alive in the background at the user explicit opt-in" />
+        </service>
+        <receiver android:name=".WidgetProvider" android:exported="true" android:label="MuseKu Pro">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/widget_museku_info" />
+        </receiver>
+        <service android:name=".QuickTileService" android:exported="true"
+            android:label="@string/tile_label"
+            android:icon="@mipmap/ic_launcher"
+            android:permission="android.permission.BIND_QUICK_SETTINGS_TILE">
+            <intent-filter>
+                <action android:name="android.service.quicksettings.action.QS_TILE" />
+            </intent-filter>
+            <meta-data android:name="android.service.quicksettings.ACTIVE_TILE" android:value="false" />
+        </service>
+        <receiver android:name=".Scheduler$ScheduleReceiver" android:exported="false" />
+        <receiver android:name=".Scheduler$BootReceiver" android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED" />
+                <action android:name="android.intent.action.MY_PACKAGE_REPLACED" />
+            </intent-filter>
+        </receiver>
+        <provider android:name=".UpdateProvider" android:authorities="id.museku.pro.update"
+            android:exported="false" android:grantUriPermissions="true" />
+        <activity android:name=".Acc1Activity" android:exported="false" android:label="@string/label_account_1"
+            android:process=":acc1" android:taskAffinity="id.museku.pro.acc1"
+            android:launchMode="singleTask" android:theme="@style/AccTheme"
+            android:configChanges="orientation|screenSize|keyboardHidden"
+            android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".Acc2Activity" android:exported="false" android:label="@string/label_account_2"
+            android:process=":acc2" android:taskAffinity="id.museku.pro.acc2"
+            android:launchMode="singleTask" android:theme="@style/AccTheme"
+            android:configChanges="orientation|screenSize|keyboardHidden"
+            android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".Acc3Activity" android:exported="false" android:label="@string/label_account_3"
+            android:process=":acc3" android:taskAffinity="id.museku.pro.acc3"
+            android:launchMode="singleTask" android:theme="@style/AccTheme"
+            android:configChanges="orientation|screenSize|keyboardHidden"
+            android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".Acc4Activity" android:exported="false" android:label="@string/label_account_4"
+            android:process=":acc4" android:taskAffinity="id.museku.pro.acc4"
+            android:launchMode="singleTask" android:theme="@style/AccTheme"
+            android:configChanges="orientation|screenSize|keyboardHidden"
+            android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".Acc5Activity" android:exported="false" android:label="@string/label_account_5"
+            android:process=":acc5" android:taskAffinity="id.museku.pro.acc5"
+            android:launchMode="singleTask" android:theme="@style/AccTheme"
+            android:configChanges="orientation|screenSize|keyboardHidden"
+            android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".Acc6Activity" android:exported="false" android:label="@string/label_account_6"
+            android:process=":acc6" android:taskAffinity="id.museku.pro.acc6"
+            android:launchMode="singleTask" android:theme="@style/AccTheme"
+            android:configChanges="orientation|screenSize|keyboardHidden"
+            android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".Acc7Activity" android:exported="false" android:label="@string/label_account_7"
+            android:process=":acc7" android:taskAffinity="id.museku.pro.acc7"
+            android:launchMode="singleTask" android:theme="@style/AccTheme"
+            android:configChanges="orientation|screenSize|keyboardHidden"
+            android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".Acc8Activity" android:exported="false" android:label="@string/label_account_8"
+            android:process=":acc8" android:taskAffinity="id.museku.pro.acc8"
+            android:launchMode="singleTask" android:theme="@style/AccTheme"
+            android:configChanges="orientation|screenSize|keyboardHidden"
+            android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".Acc9Activity" android:exported="false" android:label="@string/label_account_9"
+            android:process=":acc9" android:taskAffinity="id.museku.pro.acc9"
+            android:launchMode="singleTask" android:theme="@style/AccTheme"
+            android:configChanges="orientation|screenSize|keyboardHidden"
+            android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".Acc10Activity" android:exported="false" android:label="@string/label_account_10"
+            android:process=":acc10" android:taskAffinity="id.museku.pro.acc10"
+            android:launchMode="singleTask" android:theme="@style/AccTheme"
+            android:configChanges="orientation|screenSize|keyboardHidden"
+            android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".Acc11Activity" android:exported="false" android:label="@string/label_account_11"
+            android:process=":acc11" android:taskAffinity="id.museku.pro.acc11"
+            android:launchMode="singleTask" android:theme="@style/AccTheme"
+            android:configChanges="orientation|screenSize|keyboardHidden"
+            android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".Acc12Activity" android:exported="false" android:label="@string/label_account_12"
+            android:process=":acc12" android:taskAffinity="id.museku.pro.acc12"
+            android:launchMode="singleTask" android:theme="@style/AccTheme"
+            android:configChanges="orientation|screenSize|keyboardHidden"
+            android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".Acc13Activity" android:exported="false" android:label="@string/label_account_13"
+            android:process=":acc13" android:taskAffinity="id.museku.pro.acc13"
+            android:launchMode="singleTask" android:theme="@style/AccTheme"
+            android:configChanges="orientation|screenSize|keyboardHidden"
+            android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".Acc14Activity" android:exported="false" android:label="@string/label_account_14"
+            android:process=":acc14" android:taskAffinity="id.museku.pro.acc14"
+            android:launchMode="singleTask" android:theme="@style/AccTheme"
+            android:configChanges="orientation|screenSize|keyboardHidden"
+            android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".Acc15Activity" android:exported="false" android:label="@string/label_account_15"
+            android:process=":acc15" android:taskAffinity="id.museku.pro.acc15"
+            android:launchMode="singleTask" android:theme="@style/AccTheme"
+            android:configChanges="orientation|screenSize|keyboardHidden"
+            android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".Acc16Activity" android:exported="false" android:label="@string/label_account_16"
+            android:process=":acc16" android:taskAffinity="id.museku.pro.acc16"
+            android:launchMode="singleTask" android:theme="@style/AccTheme"
+            android:configChanges="orientation|screenSize|keyboardHidden"
+            android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".Acc17Activity" android:exported="false" android:label="@string/label_account_17"
+            android:process=":acc17" android:taskAffinity="id.museku.pro.acc17"
+            android:launchMode="singleTask" android:theme="@style/AccTheme"
+            android:configChanges="orientation|screenSize|keyboardHidden"
+            android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".Acc18Activity" android:exported="false" android:label="@string/label_account_18"
+            android:process=":acc18" android:taskAffinity="id.museku.pro.acc18"
+            android:launchMode="singleTask" android:theme="@style/AccTheme"
+            android:configChanges="orientation|screenSize|keyboardHidden"
+            android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".Acc19Activity" android:exported="false" android:label="@string/label_account_19"
+            android:process=":acc19" android:taskAffinity="id.museku.pro.acc19"
+            android:launchMode="singleTask" android:theme="@style/AccTheme"
+            android:configChanges="orientation|screenSize|keyboardHidden"
+            android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".Acc20Activity" android:exported="false" android:label="@string/label_account_20"
+            android:process=":acc20" android:taskAffinity="id.museku.pro.acc20"
+            android:launchMode="singleTask" android:theme="@style/AccTheme"
+            android:configChanges="orientation|screenSize|keyboardHidden"
+            android:windowSoftInputMode="adjustResize" />
+    </application>
+</manifest>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_desc">Favorite account and quick MuseKu Pro Send Broadcast, follows the app theme</string>
+    <string name="tile_label">MuseKu Broadcast</string>
+    <string name="label_broadcast">Send Broadcast</string>
+    <string name="label_talk">Muse Talk</string>
+    <string name="label_diagnostics">Diagnostics</string>
+    <string name="label_compare">Compare answers</string>
+    <string name="label_search">Global search</string>
+    <string name="label_widget_config">MuseKu Widget</string>
+    <string name="label_download_log">Download log</string>
+    <string name="label_account_1">Account 1</string>
+    <string name="label_account_2">Account 2</string>
+    <string name="label_account_3">Account 3</string>
+    <string name="label_account_4">Account 4</string>
+    <string name="label_account_5">Account 5</string>
+    <string name="label_account_6">Account 6</string>
+    <string name="label_account_7">Account 7</string>
+    <string name="label_account_8">Account 8</string>
+    <string name="label_account_9">Account 9</string>
+    <string name="label_account_10">Account 10</string>
+    <string name="label_account_11">Account 11</string>
+    <string name="label_account_12">Account 12</string>
+    <string name="label_account_13">Account 13</string>
+    <string name="label_account_14">Account 14</string>
+    <string name="label_account_15">Account 15</string>
+    <string name="label_account_16">Account 16</string>
+    <string name="label_account_17">Account 17</string>
+    <string name="label_account_18">Account 18</string>
+    <string name="label_account_19">Account 19</string>
+    <string name="label_account_20">Account 20</string>
+</resources>

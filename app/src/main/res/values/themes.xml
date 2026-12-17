@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="AppTheme" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">#FAF7F2</item>
+        <item name="android:statusBarColor">#00000000</item>
+        <item name="android:navigationBarColor">#00000000</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:colorAccent">#6C3CE9</item>
+    </style>
+    <style name="SubTheme" parent="AppTheme">
+        <item name="android:windowAnimationStyle">@style/PushAnim</item>
+    </style>
+    <style name="AccTheme" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">#FAF7F2</item>
+        <item name="android:windowAnimationStyle">@style/PushAnim</item>
+    </style>
+    <style name="PushAnim">
+        <item name="android:activityOpenEnterAnimation">@anim/push_in</item>
+        <item name="android:activityOpenExitAnimation">@anim/push_out</item>
+        <item name="android:activityCloseEnterAnimation">@anim/pop_in</item>
+        <item name="android:activityCloseExitAnimation">@anim/sheet_down</item>
+    </style>
+    <style name="PopAnim">
+        <item name="android:windowEnterAnimation">@anim/pop_in</item>
+        <item name="android:windowExitAnimation">@anim/pop_out</item>
+    </style>
+    <style name="SheetAnim">
+        <item name="android:windowEnterAnimation">@anim/sheet_up</item>
+        <item name="android:windowExitAnimation">@anim/sheet_down</item>
+    </style>
+    <style name="DialogLight" parent="android:Theme.Material.Light.Dialog.Alert">
+        <item name="android:colorAccent">#6C3CE9</item>
+        <item name="android:windowBackground">#FFFFFF</item>
+        <item name="android:textColorPrimary">#2B2320</item>
+        <item name="android:textColorSecondary">#756456</item>
+        <item name="android:windowAnimationStyle">@style/PopAnim</item>
+    </style>
+    <style name="DialogDark" parent="android:Theme.Material.Dialog.Alert">
+        <item name="android:colorAccent">#C4B5FD</item>
+        <item name="android:windowBackground">#241B38</item>
+        <item name="android:textColorPrimary">#FFFFFF</item>
+        <item name="android:textColorSecondary">#D9FFFFFF</item>
+        <item name="android:windowAnimationStyle">@style/PopAnim</item>
+    </style>
+</resources>

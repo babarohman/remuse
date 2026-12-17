@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_desc">Akun favorit dan Kirim Broadcast cepat MuseKu Pro, mengikuti tema aplikasi</string>
+    <string name="tile_label">MuseKu Broadcast</string>
+    <string name="label_broadcast">Kirim Broadcast</string>
+    <string name="label_talk">Muse Talk</string>
+    <string name="label_diagnostics">Diagnostik</string>
+    <string name="label_compare">Bandingkan jawaban</string>
+    <string name="label_search">Pencarian global</string>
+    <string name="label_widget_config">Widget MuseKu</string>
+    <string name="label_download_log">Log unduhan</string>
+    <string name="label_account_1">Akun 1</string>
+    <string name="label_account_2">Akun 2</string>
+    <string name="label_account_3">Akun 3</string>
+    <string name="label_account_4">Akun 4</string>
+    <string name="label_account_5">Akun 5</string>
+    <string name="label_account_6">Akun 6</string>
+    <string name="label_account_7">Akun 7</string>
+    <string name="label_account_8">Akun 8</string>
+    <string name="label_account_9">Akun 9</string>
+    <string name="label_account_10">Akun 10</string>
+    <string name="label_account_11">Akun 11</string>
+    <string name="label_account_12">Akun 12</string>
+    <string name="label_account_13">Akun 13</string>
+    <string name="label_account_14">Akun 14</string>
+    <string name="label_account_15">Akun 15</string>
+    <string name="label_account_16">Akun 16</string>
+    <string name="label_account_17">Akun 17</string>
+    <string name="label_account_18">Akun 18</string>
+    <string name="label_account_19">Akun 19</string>
+    <string name="label_account_20">Akun 20</string>
+</resources>
