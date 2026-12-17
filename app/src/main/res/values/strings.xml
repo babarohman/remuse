@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="widget_desc">Akun favorit dan Kirim Broadcast cepat MuseKu Pro, mengikuti tema aplikasi</string>
-    <string name="tile_label">MuseKu Broadcast</string>
+    <string name="widget_desc">Akun favorit dan Kirim Broadcast cepat Remuse, mengikuti tema aplikasi</string>
+    <string name="tile_label">Remuse Broadcast</string>
     <string name="label_broadcast">Kirim Broadcast</string>
     <string name="label_talk">Muse Talk</string>
     <string name="label_diagnostics">Diagnostik</string>
     <string name="label_compare">Bandingkan jawaban</string>
     <string name="label_search">Pencarian global</string>
-    <string name="label_widget_config">Widget MuseKu</string>
+    <string name="label_widget_config">Widget Remuse</string>
     <string name="label_download_log">Log unduhan</string>
     <string name="label_account_1">Akun 1</string>
     <string name="label_account_2">Akun 2</string>

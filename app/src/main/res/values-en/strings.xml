@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="widget_desc">Favorite account and quick MuseKu Pro Send Broadcast, follows the app theme</string>
-    <string name="tile_label">MuseKu Broadcast</string>
+    <string name="widget_desc">Favorite account and quick Remuse Send Broadcast, follows the app theme</string>
+    <string name="tile_label">Remuse Broadcast</string>
     <string name="label_broadcast">Send Broadcast</string>
     <string name="label_talk">Muse Talk</string>
     <string name="label_diagnostics">Diagnostics</string>
     <string name="label_compare">Compare answers</string>
     <string name="label_search">Global search</string>
-    <string name="label_widget_config">MuseKu Widget</string>
+    <string name="label_widget_config">Remuse Widget</string>
     <string name="label_download_log">Download log</string>
     <string name="label_account_1">Account 1</string>
     <string name="label_account_2">Account 2</string>

@@ -1,26 +1,27 @@
 plugins { alias(libs.plugins.android.application) }
 android {
-    namespace 'id.museku.pro'
+    namespace 'id.remuse.app'
     compileSdk 35
     defaultConfig {
-        applicationId "id.museku.pro"
+        applicationId "id.remuse.app"
         minSdk 28
         targetSdk 35
-        versionCode 34
-        versionName "1.12.1"
+        versionCode 35
+        versionName "1.0.0"
     }
     signingConfigs {
         pinned {
-            storeFile file(System.getenv("MUSEKU_STORE_FILE") ?: "/nonexistent/museku.keystore")
-            storePassword System.getenv("MUSEKU_STORE_PASSWORD") ?: "android"
-            keyAlias System.getenv("MUSEKU_KEY_ALIAS") ?: "museku"
-            keyPassword System.getenv("MUSEKU_KEY_PASSWORD") ?: "android"
+            storeFile file(System.getenv("REMUSE_STORE_FILE") ?: "/nonexistent/remuse.keystore")
+            storePassword System.getenv("REMUSE_STORE_PASSWORD") ?: "android"
+            keyAlias System.getenv("REMUSE_KEY_ALIAS") ?: "remuse"
+            keyPassword System.getenv("REMUSE_KEY_PASSWORD") ?: "android"
             storeType "jks"
         }
     }
     buildTypes {
         release {
-            if (System.getenv("MUSEKU_STORE_FILE")) signingConfig signingConfigs.pinned
+            if (System.getenv("REMUSE_STORE_FILE")) signingConfig signingConfigs.pinned
+            else signingConfig signingConfigs.debug // build optimized pribadi tanpa keystore rilis
             minifyEnabled true
             shrinkResources true
             proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'

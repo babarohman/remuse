@@ -22,11 +22,11 @@
             <action android:name="android.intent.action.TTS_SERVICE" />
         </intent>
     </queries>
-    <application android:label="MuseKu Pro" android:icon="@mipmap/ic_launcher"
+    <application android:label="Remuse" android:icon="@mipmap/ic_launcher"
         android:theme="@style/AppTheme" android:allowBackup="false"
         android:hardwareAccelerated="true" android:supportsRtl="true"
         android:usesCleartextTraffic="false">
-        <activity android:name=".MainActivity" android:exported="true" android:label="MuseKu Pro">
+        <activity android:name=".MainActivity" android:exported="true" android:label="Remuse">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
                 <category android:name="android.intent.category.LAUNCHER" />
@@ -147,11 +147,11 @@
             <property android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE"
                 android:value="Keeps this user-opened warm account slot alive in the background at the user explicit opt-in" />
         </service>
-        <receiver android:name=".WidgetProvider" android:exported="true" android:label="MuseKu Pro">
+        <receiver android:name=".WidgetProvider" android:exported="true" android:label="Remuse">
             <intent-filter>
                 <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
             </intent-filter>
-            <meta-data android:name="android.appwidget.provider" android:resource="@xml/widget_museku_info" />
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/widget_remuse_info" />
         </receiver>
         <service android:name=".QuickTileService" android:exported="true"
             android:label="@string/tile_label"
@@ -169,105 +169,105 @@
                 <action android:name="android.intent.action.MY_PACKAGE_REPLACED" />
             </intent-filter>
         </receiver>
-        <provider android:name=".UpdateProvider" android:authorities="id.museku.pro.update"
+        <provider android:name=".UpdateProvider" android:authorities="id.remuse.app.update"
             android:exported="false" android:grantUriPermissions="true" />
         <activity android:name=".Acc1Activity" android:exported="false" android:label="@string/label_account_1"
-            android:process=":acc1" android:taskAffinity="id.museku.pro.acc1"
+            android:process=":acc1" android:taskAffinity="id.remuse.app.acc1"
             android:launchMode="singleTask" android:theme="@style/AccTheme"
             android:configChanges="orientation|screenSize|keyboardHidden"
             android:windowSoftInputMode="adjustResize" />
         <activity android:name=".Acc2Activity" android:exported="false" android:label="@string/label_account_2"
-            android:process=":acc2" android:taskAffinity="id.museku.pro.acc2"
+            android:process=":acc2" android:taskAffinity="id.remuse.app.acc2"
             android:launchMode="singleTask" android:theme="@style/AccTheme"
             android:configChanges="orientation|screenSize|keyboardHidden"
             android:windowSoftInputMode="adjustResize" />
         <activity android:name=".Acc3Activity" android:exported="false" android:label="@string/label_account_3"
-            android:process=":acc3" android:taskAffinity="id.museku.pro.acc3"
+            android:process=":acc3" android:taskAffinity="id.remuse.app.acc3"
             android:launchMode="singleTask" android:theme="@style/AccTheme"
             android:configChanges="orientation|screenSize|keyboardHidden"
             android:windowSoftInputMode="adjustResize" />
         <activity android:name=".Acc4Activity" android:exported="false" android:label="@string/label_account_4"
-            android:process=":acc4" android:taskAffinity="id.museku.pro.acc4"
+            android:process=":acc4" android:taskAffinity="id.remuse.app.acc4"
             android:launchMode="singleTask" android:theme="@style/AccTheme"
             android:configChanges="orientation|screenSize|keyboardHidden"
             android:windowSoftInputMode="adjustResize" />
         <activity android:name=".Acc5Activity" android:exported="false" android:label="@string/label_account_5"
-            android:process=":acc5" android:taskAffinity="id.museku.pro.acc5"
+            android:process=":acc5" android:taskAffinity="id.remuse.app.acc5"
             android:launchMode="singleTask" android:theme="@style/AccTheme"
             android:configChanges="orientation|screenSize|keyboardHidden"
             android:windowSoftInputMode="adjustResize" />
         <activity android:name=".Acc6Activity" android:exported="false" android:label="@string/label_account_6"
-            android:process=":acc6" android:taskAffinity="id.museku.pro.acc6"
+            android:process=":acc6" android:taskAffinity="id.remuse.app.acc6"
             android:launchMode="singleTask" android:theme="@style/AccTheme"
             android:configChanges="orientation|screenSize|keyboardHidden"
             android:windowSoftInputMode="adjustResize" />
         <activity android:name=".Acc7Activity" android:exported="false" android:label="@string/label_account_7"
-            android:process=":acc7" android:taskAffinity="id.museku.pro.acc7"
+            android:process=":acc7" android:taskAffinity="id.remuse.app.acc7"
             android:launchMode="singleTask" android:theme="@style/AccTheme"
             android:configChanges="orientation|screenSize|keyboardHidden"
             android:windowSoftInputMode="adjustResize" />
         <activity android:name=".Acc8Activity" android:exported="false" android:label="@string/label_account_8"
-            android:process=":acc8" android:taskAffinity="id.museku.pro.acc8"
+            android:process=":acc8" android:taskAffinity="id.remuse.app.acc8"
             android:launchMode="singleTask" android:theme="@style/AccTheme"
             android:configChanges="orientation|screenSize|keyboardHidden"
             android:windowSoftInputMode="adjustResize" />
         <activity android:name=".Acc9Activity" android:exported="false" android:label="@string/label_account_9"
-            android:process=":acc9" android:taskAffinity="id.museku.pro.acc9"
+            android:process=":acc9" android:taskAffinity="id.remuse.app.acc9"
             android:launchMode="singleTask" android:theme="@style/AccTheme"
             android:configChanges="orientation|screenSize|keyboardHidden"
             android:windowSoftInputMode="adjustResize" />
         <activity android:name=".Acc10Activity" android:exported="false" android:label="@string/label_account_10"
-            android:process=":acc10" android:taskAffinity="id.museku.pro.acc10"
+            android:process=":acc10" android:taskAffinity="id.remuse.app.acc10"
             android:launchMode="singleTask" android:theme="@style/AccTheme"
             android:configChanges="orientation|screenSize|keyboardHidden"
             android:windowSoftInputMode="adjustResize" />
         <activity android:name=".Acc11Activity" android:exported="false" android:label="@string/label_account_11"
-            android:process=":acc11" android:taskAffinity="id.museku.pro.acc11"
+            android:process=":acc11" android:taskAffinity="id.remuse.app.acc11"
             android:launchMode="singleTask" android:theme="@style/AccTheme"
             android:configChanges="orientation|screenSize|keyboardHidden"
             android:windowSoftInputMode="adjustResize" />
         <activity android:name=".Acc12Activity" android:exported="false" android:label="@string/label_account_12"
-            android:process=":acc12" android:taskAffinity="id.museku.pro.acc12"
+            android:process=":acc12" android:taskAffinity="id.remuse.app.acc12"
             android:launchMode="singleTask" android:theme="@style/AccTheme"
             android:configChanges="orientation|screenSize|keyboardHidden"
             android:windowSoftInputMode="adjustResize" />
         <activity android:name=".Acc13Activity" android:exported="false" android:label="@string/label_account_13"
-            android:process=":acc13" android:taskAffinity="id.museku.pro.acc13"
+            android:process=":acc13" android:taskAffinity="id.remuse.app.acc13"
             android:launchMode="singleTask" android:theme="@style/AccTheme"
             android:configChanges="orientation|screenSize|keyboardHidden"
             android:windowSoftInputMode="adjustResize" />
         <activity android:name=".Acc14Activity" android:exported="false" android:label="@string/label_account_14"
-            android:process=":acc14" android:taskAffinity="id.museku.pro.acc14"
+            android:process=":acc14" android:taskAffinity="id.remuse.app.acc14"
             android:launchMode="singleTask" android:theme="@style/AccTheme"
             android:configChanges="orientation|screenSize|keyboardHidden"
             android:windowSoftInputMode="adjustResize" />
         <activity android:name=".Acc15Activity" android:exported="false" android:label="@string/label_account_15"
-            android:process=":acc15" android:taskAffinity="id.museku.pro.acc15"
+            android:process=":acc15" android:taskAffinity="id.remuse.app.acc15"
             android:launchMode="singleTask" android:theme="@style/AccTheme"
             android:configChanges="orientation|screenSize|keyboardHidden"
             android:windowSoftInputMode="adjustResize" />
         <activity android:name=".Acc16Activity" android:exported="false" android:label="@string/label_account_16"
-            android:process=":acc16" android:taskAffinity="id.museku.pro.acc16"
+            android:process=":acc16" android:taskAffinity="id.remuse.app.acc16"
             android:launchMode="singleTask" android:theme="@style/AccTheme"
             android:configChanges="orientation|screenSize|keyboardHidden"
             android:windowSoftInputMode="adjustResize" />
         <activity android:name=".Acc17Activity" android:exported="false" android:label="@string/label_account_17"
-            android:process=":acc17" android:taskAffinity="id.museku.pro.acc17"
+            android:process=":acc17" android:taskAffinity="id.remuse.app.acc17"
             android:launchMode="singleTask" android:theme="@style/AccTheme"
             android:configChanges="orientation|screenSize|keyboardHidden"
             android:windowSoftInputMode="adjustResize" />
         <activity android:name=".Acc18Activity" android:exported="false" android:label="@string/label_account_18"
-            android:process=":acc18" android:taskAffinity="id.museku.pro.acc18"
+            android:process=":acc18" android:taskAffinity="id.remuse.app.acc18"
             android:launchMode="singleTask" android:theme="@style/AccTheme"
             android:configChanges="orientation|screenSize|keyboardHidden"
             android:windowSoftInputMode="adjustResize" />
         <activity android:name=".Acc19Activity" android:exported="false" android:label="@string/label_account_19"
-            android:process=":acc19" android:taskAffinity="id.museku.pro.acc19"
+            android:process=":acc19" android:taskAffinity="id.remuse.app.acc19"
             android:launchMode="singleTask" android:theme="@style/AccTheme"
             android:configChanges="orientation|screenSize|keyboardHidden"
             android:windowSoftInputMode="adjustResize" />
         <activity android:name=".Acc20Activity" android:exported="false" android:label="@string/label_account_20"
-            android:process=":acc20" android:taskAffinity="id.museku.pro.acc20"
+            android:process=":acc20" android:taskAffinity="id.remuse.app.acc20"
             android:launchMode="singleTask" android:theme="@style/AccTheme"
             android:configChanges="orientation|screenSize|keyboardHidden"
             android:windowSoftInputMode="adjustResize" />

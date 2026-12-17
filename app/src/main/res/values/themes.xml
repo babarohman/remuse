@@ -1,18 +1,18 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <style name="AppTheme" parent="android:Theme.Material.Light.NoActionBar">
-        <item name="android:windowBackground">#FAF7F2</item>
+        <item name="android:windowBackground">#EAF4FF</item>
         <item name="android:statusBarColor">#00000000</item>
         <item name="android:navigationBarColor">#00000000</item>
         <item name="android:windowLightStatusBar">true</item>
         <item name="android:windowLightNavigationBar">true</item>
-        <item name="android:colorAccent">#6C3CE9</item>
+        <item name="android:colorAccent">#0284C7</item>
     </style>
     <style name="SubTheme" parent="AppTheme">
         <item name="android:windowAnimationStyle">@style/PushAnim</item>
     </style>
     <style name="AccTheme" parent="android:Theme.Material.Light.NoActionBar">
-        <item name="android:windowBackground">#FAF7F2</item>
+        <item name="android:windowBackground">#EAF4FF</item>
         <item name="android:windowAnimationStyle">@style/PushAnim</item>
     </style>
     <style name="PushAnim">
@@ -30,15 +30,15 @@
         <item name="android:windowExitAnimation">@anim/sheet_down</item>
     </style>
     <style name="DialogLight" parent="android:Theme.Material.Light.Dialog.Alert">
-        <item name="android:colorAccent">#6C3CE9</item>
+        <item name="android:colorAccent">#0284C7</item>
         <item name="android:windowBackground">#FFFFFF</item>
-        <item name="android:textColorPrimary">#2B2320</item>
-        <item name="android:textColorSecondary">#756456</item>
+        <item name="android:textColorPrimary">#0B2547</item>
+        <item name="android:textColorSecondary">#3D5A80</item>
         <item name="android:windowAnimationStyle">@style/PopAnim</item>
     </style>
     <style name="DialogDark" parent="android:Theme.Material.Dialog.Alert">
-        <item name="android:colorAccent">#C4B5FD</item>
-        <item name="android:windowBackground">#241B38</item>
+        <item name="android:colorAccent">#7DD3FC</item>
+        <item name="android:windowBackground">#10294D</item>
         <item name="android:textColorPrimary">#FFFFFF</item>
         <item name="android:textColorSecondary">#D9FFFFFF</item>
         <item name="android:windowAnimationStyle">@style/PopAnim</item>

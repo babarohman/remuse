@@ -1,4 +1,6 @@
-# SPEC MuseKu Pro v1.0.0
+# SPEC Remuse
+
+Dokumen ini menggambarkan fitur Remuse versi 1.13.0.
 
 ## Fondasi
 - 20 slot akun muse.ai; tiap slot Activity + proses sendiri (`:acc1`..`:acc20`),
@@ -13,7 +15,7 @@ Akun (grid/list, edit nama, avatar otomatis probe JS + custom galeri),
 Monitor (usage per slot, status kerja, toggle notifikasi pesan baru, diagnostik,
 log unduhan), Sesi (tab hangat, cookie tersimpan, tutup tab, export/import),
 Pengaturan (tema terang/gelap/sistem, wallpaper gradasi bawaan + custom,
-bahasa ID/EN, layout grid/list, proxy global, VPN/IP, update).
+bahasa ID/EN, layout grid/list, proxy global, VPN/IP).
 
 ## Broadcast & Muse Talk
 Satu pesan ke banyak akun terpilih, satu per satu, foreground service,
